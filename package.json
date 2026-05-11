@@ -1,0 +1,36 @@
+{
+  "name": "wx-minigame-toolkit",
+  "version": "1.0.0",
+  "description": "Generic public-domain toolkit for WeChat MiniGame development: Virtual Joystick, Canvas UIKit, Audio Manager, Spatial-Hash Collision System. Pure JS, no DOM, MIT licensed.",
+  "keywords": [
+    "wechat",
+    "weixin",
+    "minigame",
+    "weapp",
+    "canvas",
+    "joystick",
+    "ui",
+    "spatial-hash",
+    "collision",
+    "audio"
+  ],
+  "main": "src/index.js",
+  "files": [
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "echo \"This is a public-domain library; integration tests live in consumer projects.\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amethystfob/wx-minigame-toolkit.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
